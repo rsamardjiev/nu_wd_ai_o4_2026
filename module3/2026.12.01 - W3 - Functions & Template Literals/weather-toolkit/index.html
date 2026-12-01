@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Toolkit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Weather Toolkit</h1>
+    <label for="tempInput">Temperature (°C)</label>
+    <input id="tempInput" type="text" placeholder="e.g. 18">
+    <label for="codeInput">Weather code</label>
+    <input id="codeInput" type="text" placeholder="e.g. 61">
+    <button id="showButton">Show</button>
+    <div class="card"><p class="message" id="summary">Type a temperature and a code.</p></div>
+    <p>Weather URL for Skopje: <code id="url"></code></p>
+  </main>
+  <!-- weather.js holds the functions; app.js uses them -->
+  <script src="weather.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

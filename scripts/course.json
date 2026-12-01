@@ -1,0 +1,38 @@
+{
+  "module": 3,
+  "materialsDir": "../Materials/Module3_Mentor_Starter_Kit_v8",
+  "workshops": [
+    {
+      "number": 1,
+      "title": "JavaScript, the DOM & Variables"
+    },
+    {
+      "number": 2,
+      "title": "Conditional Statements & User Input"
+    },
+    {
+      "number": 3,
+      "title": "Functions & Template Literals"
+    },
+    {
+      "number": 4,
+      "title": "Arrays, Loops & Objects"
+    },
+    {
+      "number": 5,
+      "title": "JSON & Public APIs"
+    },
+    {
+      "number": 6,
+      "title": "API Lab & Project Kick-off"
+    },
+    {
+      "number": 7,
+      "title": "Forms, Two Requests & Reliable API Calls"
+    },
+    {
+      "number": 8,
+      "title": "Debugging, Deployment & Progress Check-in"
+    }
+  ]
+}

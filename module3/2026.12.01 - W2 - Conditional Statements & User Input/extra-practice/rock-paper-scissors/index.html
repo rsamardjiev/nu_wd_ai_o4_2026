@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock-Paper-Scissors</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+    input, select, button { font: inherit; padding: .4rem .6rem; margin: .2rem 0; }
+    .card { border: 1px solid #ccc; border-radius: 8px; padding: .6rem 1rem; margin: .5rem 0; }
+  </style>
+</head>
+<body>
+  <h1>Rock-Paper-Scissors</h1>
+  <label>Player 1 <select id="p1"><option>rock</option><option>paper</option><option>scissors</option></select></label>
+  <label>Player 2 <select id="p2"><option>rock</option><option>paper</option><option>scissors</option></select></label>
+  <button id="playButton">Play</button>
+  <p id="winner"></p>
+  <script src="app.js"></script>
+</body>
+</html>

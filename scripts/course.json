@@ -1,38 +1,47 @@
 {
   "module": 3,
   "materialsDir": "../Materials/Module3_Mentor_Starter_Kit_v8",
+  "presentationsDir": "../Presentations/pdf",
   "workshops": [
     {
       "number": 1,
-      "title": "JavaScript, the DOM & Variables"
+      "title": "JavaScript, the DOM & Variables",
+      "presentationFile": "Module3_ W1 - JavaScript DOM Variables_.pdf"
     },
     {
       "number": 2,
-      "title": "Conditional Statements & User Input"
+      "title": "Conditional Statements & User Input",
+      "presentationFile": "Module3_ W2 - Conditional Statements_.pdf"
     },
     {
       "number": 3,
-      "title": "Functions & Template Literals"
+      "title": "Functions & Template Literals",
+      "presentationFile": "Module3_ W3 - Functions Template Literals_.pdf"
     },
     {
       "number": 4,
-      "title": "Arrays, Loops & Objects"
+      "title": "Arrays, Loops & Objects",
+      "presentationFile": "Module3_ W4 - Arrays Loops Objects_.pdf"
     },
     {
       "number": 5,
-      "title": "JSON & Public APIs"
+      "title": "JSON & Public APIs",
+      "presentationFile": "Module3_ W5 - JSON Public APIs_.pdf"
     },
     {
       "number": 6,
-      "title": "API Lab & Project Kick-off"
+      "title": "API Lab & Project Kick-off",
+      "presentationFile": "Module3_ W6 - API Lab Project Kickoff.pdf"
     },
     {
       "number": 7,
-      "title": "Forms, Two Requests & Reliable API Calls"
+      "title": "Forms, Two Requests & Reliable API Calls",
+      "presentationFile": "Module3_ W7 - Forms Two Requests Reliable APIs.pdf"
     },
     {
       "number": 8,
-      "title": "Debugging, Deployment & Progress Check-in"
+      "title": "Debugging, Deployment & Progress Check-in",
+      "presentationFile": "Module3_ W8 - Debugging Deployment Check-in.pdf"
     }
   ]
 }

@@ -112,15 +112,23 @@
 
 // let myVar = 1000;
 
-function myFnScoping() {
-  let myVar = 100;
-  if (true) {
-    let myVar = 10;
-    console.log(myVar); // 10
-  }
-  console.log(myVar); // 100
-}
+// function myFnScoping() {
+//   let myVar = 100;
+//   if (true) {
+//     let myVar = 10;
+//     console.log(myVar); // 10
+//   }
+//   console.log(myVar); // 100
+// }
 
 // myFnScoping();
 
 // console.log(myVar); // 1000
+
+function greet(name) {
+  return `Hello ${name}`;
+}
+
+greet("Riste");
+greet("David");
+greet("Dimitar");

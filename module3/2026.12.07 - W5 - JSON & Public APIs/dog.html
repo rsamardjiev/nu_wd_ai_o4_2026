@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Random dog</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 640px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+      img {
+        max-width: 100%;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Random dog</h1>
+    <button id="newDog">New dog</button>
+    <p id="status"></p>
+    <h1 id="breed"></h1>
+    <img id="dog" alt="A random dog" />
+    <script>
+      const statusText = document.getElementById("status");
+      const img = document.getElementById("dog");
+      const breed = document.getElementById("breed");
+
+      async function loadDog() {
+        // TODO: show "Loading…" in statusText
+        breed.textContent = "Loading...";
+        const response = await fetch("https://dog.ceo/api/breeds/image/random");
+        const data = await response.json(); // { message: "https://…jpg", status: "success" }
+        img.src = data.message;
+        // TODO: clear statusText when the picture is ready
+        // statusText.textContent = "";
+        breed.textContent = data.message.split("breeds")[1].split("/")[1];
+        // breed.textContent = data.message.split("/")[4]
+      }
+
+      loadDog();
+      document.getElementById("newDog").addEventListener("click", loadDog);
+
+      // Solution for the TODOs:
+      //   statusText.textContent = "Loading…";   (first line of loadDog)
+      //   statusText.textContent = "";           (last line of loadDog)
+      // Extension (breed name): data.message.split("/")[4]
+    </script>
+  </body>
+</html>

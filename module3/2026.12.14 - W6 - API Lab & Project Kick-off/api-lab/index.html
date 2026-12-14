@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Lab — three APIs, one recipe</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 680px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        line-height: 1.5;
+      }
+      section {
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        padding: 0.5rem 1rem 1rem;
+        margin: 1rem 0;
+      }
+      input,
+      button,
+      select {
+        font: inherit;
+        padding: 0.35rem 0.6rem;
+        margin: 0.2rem 0;
+      }
+      .box {
+        width: 120px;
+        height: 80px;
+        background: #ddd;
+        border-radius: 8px;
+      }
+      article {
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 0.4rem 0.8rem;
+        margin: 0.4rem 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>API Lab — three APIs, one recipe</h1>
+    <p>
+      Open the Console (right-click → Inspect → Console). Do the exercises in
+      practice.js one by one.
+    </p>
+    <section>
+      <h2>Station 1 — TV show search (TVmaze)</h2>
+      <input id="showInput" type="text" placeholder="e.g. bluey" />
+      <button id="showButton">Search</button>
+      <div id="shows">
+        <!-- <article>
+          <h3>Title</h3>
+          <p>Genre</p>
+          <img src="" alt="" />
+        </article> -->
+      </div>
+    </section>
+    <section>
+      <h2>Station 2 — Countries (REST Countries)</h2>
+      <input id="countryInput" type="text" placeholder="e.g. macedonia" />
+      <button id="countryButton">Search</button>
+      <div id="country"></div>
+    </section>
+    <section>
+      <h2>Station 3 — Advice of the day (Advice Slip)</h2>
+      <button id="adviceButton">New advice</button>
+      <p id="advice"></p>
+    </section>
+    <script src="practice.js"></script>
+  </body>
+</html>

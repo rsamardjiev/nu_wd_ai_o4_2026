@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Library</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <h1>Smart Library</h1>
+
+  <label for="search">Search by title or author</label>
+  <input id="search" type="search" placeholder="e.g. dahl">
+
+  <table>
+    <thead><tr><th>Title</th><th>Author</th><th>Year</th><th>Status</th></tr></thead>
+    <tbody id="books"></tbody>
+  </table>
+  <p id="empty"></p>
+
+  <h2>Add a book</h2>
+  <form id="add-form" novalidate>
+    <label for="title">Title</label>
+    <input id="title" type="text">
+    <label for="author">Author</label>
+    <input id="author" type="text">
+    <label for="year">Year</label>
+    <input id="year" type="text">
+    <button type="submit">Add book</button>
+    <p id="form-error" role="alert"></p>
+  </form>
+</body>
+</html>

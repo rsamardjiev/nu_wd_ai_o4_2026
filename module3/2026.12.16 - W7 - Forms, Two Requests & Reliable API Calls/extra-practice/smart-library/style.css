@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 1rem; color: #232f48; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+th, td { text-align: left; padding: 0.4rem; border-bottom: 1px solid #ddd; }
+form { display: grid; gap: 0.3rem; max-width: 320px; }
+#form-error { color: #b00020; }
+.available { color: #1b7a3a; } .borrowed { color: #b00020; }

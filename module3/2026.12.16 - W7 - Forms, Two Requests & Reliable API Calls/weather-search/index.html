@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Weather Search</h1>
+    <form id="searchForm" novalidate>
+      <label for="cityInput">City</label>
+      <input id="cityInput" type="text" placeholder="e.g. Skopje">
+      <button type="submit">Search</button>
+    </form>
+    <p class="message" id="status" role="status"></p>
+    <div class="card">
+      <h2 id="cityName">—</h2>
+      <p class="big" id="currentTemp">--°C</p>
+      <p id="currentText"></p>
+    </div>
+    <ul class="forecast" id="forecast"></ul>
+    <p><small>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a></small></p>
+  </main>
+  <script src="weather.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

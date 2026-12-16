@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workshop 7 — Practice</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 680px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        line-height: 1.5;
+      }
+      section {
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        padding: 0.5rem 1rem 1rem;
+        margin: 1rem 0;
+      }
+      input,
+      button,
+      select {
+        font: inherit;
+        padding: 0.35rem 0.6rem;
+        margin: 0.2rem 0;
+      }
+      .box {
+        width: 120px;
+        height: 80px;
+        background: #ddd;
+        border-radius: 8px;
+      }
+      article {
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 0.4rem 0.8rem;
+        margin: 0.4rem 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Workshop 7 — Practice</h1>
+    <p>
+      Open the Console (right-click → Inspect → Console). Do the exercises in
+      practice.js one by one.
+    </p>
+    <section>
+      <h2>Practice 1 — Sign-up form</h2>
+      <form id="signupForm" novalidate>
+        <input id="nameInput" type="text" placeholder="Name" />
+        <input id="ageInput" type="text" placeholder="Age" />
+        <button type="submit">Sign up</button>
+      </form>
+      <p id="formMessage"></p>
+    </section>
+    <section>
+      <h2>Practice 2 — A reliable dog</h2>
+      <button id="dogButton">New dog</button>
+      <p id="dogStatus"></p>
+      <img id="dog" alt="A random dog" style="max-width: 100%" />
+    </section>
+    <section>
+      <h2>Practice 3 — Filter</h2>
+      <input id="filterInput" type="text" placeholder="Type part of a city" />
+      <ul id="cityList"></ul>
+    </section>
+    <script src="practice.js"></script>
+  </body>
+</html>
